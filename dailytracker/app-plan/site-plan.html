@@ -1,0 +1,118 @@
+
+<html lang="en-us"><head>
+		<meta charset="utf-8">
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="site-plan.css">
+		<style> 
+		
+			img {
+				width: 500px;
+			}
+		</style>
+	</head>
+
+	<body>
+		<header>
+			<h1>daily exercise tracker Project Plan</h1>
+			<h2>Ben Shelley</h2>
+			<h2>WDD 131</h2>
+			<!-- In the header above, add the name or your site, your name and class number. For example if you are in section 3 you would put WDD 131.03 -->
+		</header>
+		<main>
+			
+			<hr>
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>To me and to many other people exercising is important, it is a crusial way for us to stay healthy. My goal in to create a website that would make it easy to track progress. staying up to date on progress and improvment in general is usually the hardest part so an easy to use tracker is key</p>
+			<!-- change this -->
+
+			<h3>Audience</h3>
+			<p>My target audiance is really just about anyone, it will be good for young and old, fit and unfit.</p>
+			<!-- change this -->
+
+			<h3>Dynamic elements</h3>
+			<p>there will be a dynamic element to select different types of exercises, because. each exercise can be different they will have different menus that will pop up corilated with the selected one. within each there will likely be different things that will change but most of it will be user inputs</p>
+			<!-- change this -->
+
+			<h3>Color Palette</h3>
+			<!--  The colors you choose for a website are one of the most important decisions you will make. Follow the instructions on the activity in iLearn then return and replace the color codes below with the hex color codes (the 6 digit numbers that show at the bottom of each color) for the colors you have chosen below.  You should have at least 2 colors but do not have to fill in all 4 if you do not need them.  -->
+
+			<!-- Copy and paste the URL to your finished palette below Make sure to paste it into both spots -->
+			Palette URL:
+			<a href="https://coolors.co/396e94-e7c24f-a43312-381d2a-aabd8c" target="_blank">https://coolors.co/396e94-e7c24f-a43312-381d2a-aabd8c</a>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary: white</th>
+						<th>Secondary: grey</th>
+						<th>Accent 1: light blue</th>
+						<th>Accent 2: dark blue</th>
+					</tr>
+					<!-- Replace the numbers in the boxes below with your hex color codes. Then switch to the site-plan.css file and change your colors there as well. -->
+					<tr>
+						<td class="primary">[##FFFFFF]</td>
+						<td class="secondary">[#EAEAEE]</td>
+						<td class="accent1">[#8EB6DC]</td>
+						<td class="accent2">[#1470AF]</td>
+					</tr>
+				</tbody>
+			</table>
+
+			
+
+			<h3>Pseudocode for your project</h3>
+			<p>
+				<!-- Home page(no javascript needed) -->
+				<!-- Page 1 -->
+
+				STATE
+				workoutTypes = ["Weighted", "Bodyweight", "Cardio"]
+				selectedTypeIndex = 0
+				savedWorkouts = empty list
+
+				WHEN user clicks workout Type button:
+				MOVE selectedTypeIndex to next item in workoutTypes (wrap around to start)
+				SET currentType to workoutTypes[selectedTypeIndex]
+				UPDATE Type button text to currentType
+
+				IF currentType is "Weighted" THEN
+					SHOW Weighted input field
+				ELSE
+					HIDE Weighted input field
+					CLEAR Weighted input field
+				END IF
+
+				WHEN user submits Record form:
+				STOP page from refreshing
+				CREATE workoutEntry from form inputs (type, time, exercise, weighted, sets)
+				ADD workoutEntry to savedWorkouts
+				CLEAR all form inputs
+				DISPLAY "Workout recorded." message
+
+
+				
+			</p>
+
+			<h3>Wireframes</h3>
+			<p>
+				Create wireframes for your project page(s). One for each page and list them
+				here. 
+			</p>
+
+			<h3>Landing page</h3>
+           
+			<p>
+				for my home page i think i wil keep it pretty accurate the wireframe. 
+			</p>
+			<img src="homepage-img.jpeg" alt="home page wireframe">
+
+			<h3>[Page 2 if needed]</h3>
+			<p>
+				menues from the home page will remain consistent throughout al pages. I forgot to specify but for the selecting of exercise types will actually be a drop down menu.
+			</p>
+			<img src="page1.jpeg" alt="page 2 wireframe">
+		</main>
+	
+
+</body></html>
