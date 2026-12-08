@@ -63,32 +63,30 @@
 
 			<h3>Pseudocode for your project</h3>
 			<p>
-				<!-- Home page(no javascript needed) -->
-				<!-- Page 1 -->
 
-				STATE
-				workoutTypes = ["Weighted", "Bodyweight", "Cardio"]
-				selectedTypeIndex = 0
-				savedWorkouts = empty list
-
-				WHEN user clicks workout Type button:
-				MOVE selectedTypeIndex to next item in workoutTypes (wrap around to start)
-				SET currentType to workoutTypes[selectedTypeIndex]
-				UPDATE Type button text to currentType
-
-				IF currentType is "Weighted" THEN
-					SHOW Weighted input field
-				ELSE
-					HIDE Weighted input field
-					CLEAR Weighted input field
-				END IF
-
-				WHEN user submits Record form:
-				STOP page from refreshing
-				CREATE workoutEntry from form inputs (type, time, exercise, weighted, sets)
-				ADD workoutEntry to savedWorkouts
-				CLEAR all form inputs
-				DISPLAY "Workout recorded." message
+				STATE<br>
+				workoutTypes = ["Weighted", "Bodyweight", "Cardio"]<br>
+				selectedTypeIndex = 0<br>
+				savedWorkouts = empty list<br>
+<br>
+				WHEN user clicks workout Type button:<br>
+				MOVE selectedTypeIndex to next item in workoutTypes (wrap around to start)<br>
+				SET currentType to workoutTypes[selectedTypeIndex]<br>
+				UPDATE Type button text to currentType<br>
+<br>
+				IF currentType is "Weighted" THEN<br>
+					SHOW Weighted input field<br>
+				ELSE<br>
+					HIDE Weighted input field<br>
+					CLEAR Weighted input field<br>
+				END IF<br>
+<br>
+				WHEN user submits Record form:<br>
+				STOP page from refreshing<br>
+				CREATE workoutEntry from form inputs (type, time, exercise, weighted, sets)<br>
+				ADD workoutEntry to savedWorkouts<br>
+				CLEAR all form inputs<br>
+				DISPLAY "Workout recorded." message<br>
 
 
 				
